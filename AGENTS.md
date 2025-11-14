@@ -17,3 +17,5 @@ ctest --test-dir build
 ```
 
 Create the directories you need to complete your tasks or what you deem best considering coding best practices.
+
+After all else is done, run the app itself.
