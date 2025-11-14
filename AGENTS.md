@@ -16,3 +16,4 @@ To run tests, run:
 ctest --test-dir build
 ```
 
+Create the directories you need to complete your tasks or what you deem best considering coding best practices.
